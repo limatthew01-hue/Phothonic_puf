@@ -1,0 +1,17 @@
+{
+  "model": "ideal lossless MZI stages with simulated phase offsets",
+  "numpy": "2.3.5",
+  "phase_points": 361,
+  "closed_form_max_absolute_error": 6.661338147750939e-16,
+  "power_balance_max_absolute_error": 7.771561172376096e-16,
+  "phase_seed": 42,
+  "offset_seeds": [
+    0,
+    19
+  ],
+  "stages": 8,
+  "simulated_devices": 20,
+  "shared_phase_vectors": 500,
+  "in_range_responses": 10000,
+  "mean_across_device_standard_deviation": 0.047418849683378554
+}
